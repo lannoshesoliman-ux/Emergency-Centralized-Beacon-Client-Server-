@@ -2,7 +2,7 @@ import socket
 import struct
 import time
 import sqlite_db  # هنا التصحيح: استدعاء ملفك الخاص sqlite_db.py
-
+# this is server code
 def start_server():
     SERVER_IP = "0.0.0.0"
     SERVER_PORT = 5555
